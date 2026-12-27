@@ -2,6 +2,8 @@
 
 서울의 밤을 담은 Orca 다크 테마입니다. 앱 테마, 코드 색, 터미널 팔레트가 한 묶음으로 들어 있습니다.
 
+[Open in Orca](https://orca.dev/plugins/suho-han.seoul-night?catalog=community)
+
 ![Seoul Night](images/cover.png)
 
 ## 컨셉
@@ -38,10 +40,19 @@
 
 Orca 1.4.246 이상이 필요합니다.
 
+1. Orca에서 **Settings → Plugins**를 열고 **Seoul Night**을 검색해 설치한 뒤 활성화합니다. 위의 **Open in Orca** 링크로 플러그인 페이지를 바로 열 수도 있습니다.
+2. **Settings → Appearance**에서 Dark 테마로 **Seoul Night**을 고릅니다. 터미널 색도 그 옆에서 함께 고를 수 있습니다.
+
+검색에 나오지 않으면 **Add plugin → From a Git URL…**에 `https://github.com/suho-han/seoul-night-orca#v0.1.0`을 넣어 설치합니다.
+
+### 개발 폴더로 불러오기
+
+테마를 직접 고치면서 쓸 때의 방법입니다.
+
 1. 이 폴더를 원하는 위치에 둡니다.
 2. Orca에서 **Settings → Plugins**를 열고 플러그인을 켠 뒤, **Development folders…**에 이 폴더를 추가하고 활성화합니다.
    터미널에서는 `orca plugin dev load <이 폴더>`로 같은 일을 합니다.
-3. **Settings → Appearance**에서 Dark 테마로 **Seoul Night**을 고릅니다. 터미널 색도 그 옆에서 함께 고를 수 있습니다.
+3. **Settings → Appearance**에서 **Seoul Night**을 고릅니다.
 
 폴더가 WSL이나 네트워크 경로에 있으면 저장해도 바로 반영되지 않을 수 있습니다. 그때는 `orca plugin dev reload <이 폴더>`를 실행합니다.
 
