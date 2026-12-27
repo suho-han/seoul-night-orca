@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Seoul Night</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#11151e"/>
+      <stop offset="1" stop-color="#3a4f7d"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <!-- 달 -->
+  <circle cx="256" cy="190" r="188" fill="#78bbf7" opacity=".12"/>
+  <circle cx="256" cy="190" r="154" fill="#ebe6da"/>
+  <!-- 위층 지붕 -->
+  <path d="M96 174C134 194 164 184 184 152H328C348 184 378 194 416 174C410 206 396 220 374 226H138C116 220 102 206 96 174Z" fill="#0c0f17"/>
+  <rect x="172" y="138" width="168" height="20" rx="8" fill="#0c0f17"/>
+  <rect x="150" y="226" width="212" height="14" fill="#f5837a"/>
+  <rect x="150" y="240" width="212" height="34" fill="#0c0f17"/>
+  <g fill="#f0ca6b"><rect x="168" y="246" width="36" height="22"/><rect x="216" y="246" width="36" height="22"/><rect x="260" y="246" width="36" height="22"/><rect x="308" y="246" width="36" height="22"/></g>
+  <!-- 아래층 지붕 -->
+  <path d="M40 278C84 304 120 296 146 268H366C392 296 428 304 472 278C466 314 448 330 422 336H90C64 330 46 314 40 278Z" fill="#0c0f17"/>
+  <rect x="96" y="336" width="320" height="14" fill="#f5837a"/>
+  <rect x="96" y="350" width="320" height="12" fill="#6fd3c0"/>
+  <!-- 석축과 홍예문 셋 -->
+  <path d="M66 362H446L464 512H48Z" fill="#8b96ad"/>
+  <path d="M66 362H446L448 376H64Z" fill="#b9c2d2"/>
+  <g fill="#0c0f17">
+    <path d="M208 512V436A48 48 0 0 1 304 436V512Z"/>
+    <path d="M104 512V450A34 34 0 0 1 172 450V512Z"/>
+    <path d="M340 512V450A34 34 0 0 1 408 450V512Z"/>
+  </g>
+  <g fill="#f0ca6b">
+    <path d="M224 512V438A32 32 0 0 1 288 438V512Z"/>
+    <path d="M116 512V452A22 22 0 0 1 160 452V512Z"/>
+    <path d="M352 512V452A22 22 0 0 1 396 452V512Z"/>
+  </g>
+</svg>
