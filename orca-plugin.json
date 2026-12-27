@@ -1,0 +1,33 @@
+{
+  "manifestVersion": 2,
+  "id": "seoul-night",
+  "name": "Seoul Night",
+  "version": "0.1.0",
+  "execution": "data",
+  "description": "서울의 밤을 담은 다크 테마. 기와빛 밤하늘 위에 한지색 글씨와 단청의 색. A dark theme drawn from Seoul at night, with matching code and terminal colors.",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "seoul-night",
+        "title": "Seoul Night",
+        "path": "themes/seoul-night.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "seoul-night",
+        "title": "Seoul Night",
+        "path": "terminal/seoul-night.json"
+      }
+    ]
+  },
+  "capabilities": [],
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Seoul Night 테마로 칠한 Orca의 코드 에디터, 터미널, 채팅 diff와 팔레트"
+  }
+}
