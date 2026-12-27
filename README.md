@@ -8,15 +8,15 @@
 
 ## 미리보기
 
-화면 속 프로젝트와 코드는 예시로 지어낸 것입니다.
+화면 속 코드는 미리보기용으로 만든 간단한 PyTorch 예시입니다.
 
 **작업 화면** — 편집기, 터미널, 파일 탐색기
 
 ![편집기와 터미널](images/workspace.png)
 
-**코드** — TSX, Python, CSS, Markdown
+**코드** — Python, TOML, Markdown
 
-![여러 언어의 코드](images/code.png)
+![Python 딥러닝 예시 코드](images/code.png)
 
 **변경 비교** — diff와 소스 제어
 

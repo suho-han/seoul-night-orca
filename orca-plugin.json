@@ -33,11 +33,11 @@
   "screenshots": [
     {
       "path": "images/workspace.png",
-      "alt": "Seoul Night을 적용한 Orca 작업 화면. TypeScript 편집기 아래에 터미널, 오른쪽에 파일 탐색기"
+      "alt": "Seoul Night을 적용한 Orca 작업 화면. PyTorch 모델 코드 아래에 학습 로그가 나온 터미널, 오른쪽에 파일 탐색기"
     },
     {
       "path": "images/code.png",
-      "alt": "TSX, Python, CSS, Markdown 파일을 나란히 연 Orca 편집기"
+      "alt": "Python 학습 코드, 데이터셋 코드, TOML 설정, Markdown 문서를 나란히 연 Orca 편집기"
     },
     {
       "path": "images/diff.png",
