@@ -4,7 +4,9 @@
 
 서울의 밤을 담은 Orca 다크 테마입니다. 앱, 코드, 터미널 색이 함께 바뀝니다.
 
-[Open in Orca](https://orca.dev/plugins/suho-han.seoul-night?catalog=community)
+<p align="center">
+  <a href="https://orca.dev/plugins/suho-han.seoul-night?catalog=community"><img src="images/download-in-orca.svg" height="92" alt="Download this theme in Orca"></a>
+</p>
 
 ![Seoul Night](images/cover.png)
 
