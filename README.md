@@ -24,6 +24,17 @@ git clone https://github.com/suho-han/seoul-night-orca.git
 orca plugin dev load ./seoul-night-orca
 ```
 
+## 추천 글꼴
+
+한글과 영문이 섞인 화면에 잘 어울리는 조합입니다. 테마에는 글꼴이 들어 있지 않아 따로 설치하고 골라야 합니다. 아래 미리보기는 다른 글꼴로 찍은 화면입니다.
+
+| 자리 | 글꼴 | 고르는 곳 (Settings → Appearance) |
+| --- | --- | --- |
+| 인터페이스 | [Pretendard GOV](https://github.com/orioncactus/pretendard/releases) | Interface font |
+| 터미널, 에디터 | [Monoplex CJK Nerd Font](https://github.com/y-kim/monoplex/releases) | Terminal → Font family |
+
+에디터는 기본적으로 터미널 글꼴을 따라갑니다.
+
 ## 미리보기
 
 ![편집기와 터미널](images/workspace.png)
